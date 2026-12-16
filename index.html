@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f5f5b">
+<title>Thuis Gerust – demo</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="demobar" class="demobar" role="navigation" aria-label="Demoweergave kiezen">
+  <span class="demobar-label">Demo-weergave:</span>
+  <div class="demobar-views">
+    <button class="viewbtn" data-view="senior" aria-pressed="true">Oudere</button>
+    <button class="viewbtn" data-view="family" aria-pressed="false">Familie</button>
+    <button class="viewbtn" data-view="team" aria-pressed="false">Team</button>
+  </div>
+  <button id="resetBtn" class="resetbtn">↺ Reset demo</button>
+</div>
+<div class="fictionbar">Demo met fictieve voorbeeldgegevens. Er wordt niets echt verstuurd of gebeld, behalve als je zelf op “Bel 112” drukt.</div>
+<main id="app"></main>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="./app.js"></script>
+</body>
+</html>
